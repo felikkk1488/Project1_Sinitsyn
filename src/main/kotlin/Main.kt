@@ -1,7 +1,17 @@
-fun main(args: Array<String>) {
-    println("Hello World!")
+fun main() {
+    val test = "AAADSSSRRTTHAAAA"
+    var count = 1
 
-    // Try adding program arguments via Run/Debug configuration.
-    // Learn more about running applications: https://www.jetbrains.com/help/idea/running-applications.html.
-    println("Program arguments: ${args.joinToString()}")
+    for (i in 0 until test.length - 1) {
+        if (test[i] == test[i + 1]) {
+            count++
+        } else {
+            print(test[i])
+            if (count > 1) print(count)
+            count = 1
+        }
+    }
+
+    print(test.last())
+    if (count > 1) print(count)
 }
